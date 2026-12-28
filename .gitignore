@@ -1,0 +1,36 @@
+# Secrets and player data: never commit these
+credentials.yml
+accounts.yml
+accounts.yml.*
+credentials.yml.*
+token.key.*
+network-ranks.yml.*
+*.p12
+*.jks
+*.bak
+token.key
+network-ranks.yml
+*.env
+.env*
+*.pem
+*.key
+*.db
+*.sqlite*
+*.mv.db
+*.sql
+*.log
+logs/
+forwarding.secret
+
+# Build output and server jars
+build/
+dist/
+libs/
+*.jar
+*.class
+
+# Editors
+.idea/
+.vscode/
+*.iml
+.claude/

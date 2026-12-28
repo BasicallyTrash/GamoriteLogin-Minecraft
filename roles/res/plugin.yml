@@ -1,0 +1,10 @@
+name: GamoriteRoles
+version: '0.5.0'
+main: dev.oceancraft.roles.GamoriteRoles
+api-version: '1.21'
+depend: [LuckPerms]
+description: Apply the current Velocity login's temporary LuckPerms groups on a game server.
+commands:
+  gamorite:
+    description: Show your verified Gamorite account and local perks
+    usage: /gamorite status

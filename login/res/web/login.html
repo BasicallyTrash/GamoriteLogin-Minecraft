@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>{{brand}} · {{title}}</title>
+  <link rel="stylesheet" href="/login.css">
+  <script defer src="/login.js"></script>
+</head>
+<body>
+  <main>
+    <header><span aria-hidden="true"></span> Gamorite <b>/</b> {{brand}}</header>
+    <h1>{{title}}</h1>
+    <p id="status" role="status" data-signing-in="{{signing-in}}" data-retry="{{retry}}"
+       data-preparing="{{preparing}}" data-confirm="{{confirm}}">{{start}}</p>
+    <form hidden autocomplete="off">
+      <label for="token">{{token-label}}</label>
+      <input id="token" type="password" autocomplete="off" spellcheck="false" required minlength="8" maxlength="512" aria-describedby="hint">
+      <p id="hint">{{hint}} Only use a link you opened yourself on a server you trust. The server keeps your token in memory during this session for role checks. Use /unlink to sign out.</p>
+      <label id="choice" hidden><input id="override" type="checkbox"> {{choice}}</label>
+      <p id="mandatory" hidden>{{mandatory}}</p>
+      <button type="submit">{{submit}}</button>
+    </form>
+    <section id="confirmation" hidden>
+      <code id="command" tabindex="0"></code>
+      <button id="copy" type="button" data-copied="{{copied}}" data-manual="{{copy-manually}}">{{copy}}</button>
+    </section>
+    <noscript>Enable JavaScript to sign in.</noscript>
+  </main>
+</body>
+</html>

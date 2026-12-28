@@ -1,0 +1,21 @@
+name: GamoriteLogin
+version: '0.5.0'
+main: dev.oceancraft.gamoritelogin.GamoriteLogin
+api-version: '1.21'
+depend: [LuckPerms]
+description: Verify a Gamorite account and grant session-only perks.
+commands:
+  login:
+    description: Open the HTTPS login page or confirm a one-time code
+    usage: /login [-o] | /login confirm <code>
+    permission: gamoritelogin.login
+  unlink:
+    description: End your own session and disconnect. Your Minecraft name stays reserved.
+    usage: /unlink
+  gamorite:
+    description: Show login help or your own active Gamorite perks
+    aliases: [gamoritelinks]
+    usage: /gamorite [status]
+permissions:
+  gamoritelogin.login:
+    default: true

@@ -1,0 +1,63 @@
+# Reload with gamorite reload in the Paper console. Missing keys use the bundled English text.
+# brand is plain text. accent is a six-digit hex colour. No HTML, commands or URLs are evaluated.
+brand: 'Minecraft'
+accent: '#b9adff'
+
+# In-game text accepts &a style colours and {accent}. {brand}, {player}, {seconds} and
+# {username} are plain text. {username} is available only after verification.
+chat:
+  title: '{accent}{brand} &7· &fGamorite'
+  subtitle: '&f/login'
+  unavailable-title: '&cLogin unavailable'
+  unavailable: '&cThe login page is unavailable. Contact an admin.'
+  timeout: 'Login expired. Rejoin and use /login.'
+  instructions: '&eUse &f/login &eto sign in to {brand}.'
+  optional-instructions: '&eUse &f/login &eor &f/login -o &eto show your Gamorite name.'
+  safety: '&7Enter your token only on the HTTPS page. Use &f/gamorite &7for help.'
+  help: '&7Use &f/login &7to sign in, &f/gamorite status &7to check your perks or &f/unlink &7to sign out.'
+  help-link: '{accent}Open Gamorite → Settings → Connected apps'
+  login-link: '{accent}Open your private Gamorite login page'
+  login-first: '&cLog in first with /login. Use /gamorite for help.'
+  signed-in: '&aLogged in as {username}.'
+  already-signed-in: '&aAlready signed in. Use /unlink to sign out.'
+  signed-out: 'Signed out. Your name stays reserved. Rejoin and use /login.'
+  invalid-command: '&cType /login for a private link. Never enter your token in Minecraft.'
+  checking: '&7Checking with Gamorite…'
+  busy: '&7Already checking your login.'
+  retry: '&ePlease wait a moment before trying again.'
+  invalid-code: '&cInvalid or expired code. Start again with /login.'
+  invalid-token: "&cGamorite didn't accept that token. Use /login to try again."
+  subscription: "&cThis server's Gamorite app needs an active subscription."
+  api-busy: '&eGamorite is busy. Try again later.'
+  api-unavailable: '&eGamorite is unavailable. Try again shortly.'
+  wrong-community: '&cYour account was checked for a different community.'
+  wrong-account: "&cThis Minecraft name and Gamorite account don't match the existing link."
+  wrong-spelling: 'Use the exact spelling of your registered Minecraft name.'
+  save-failed: '&cCould not save the link. Contact the server owner.'
+  attempts: 'Too many failed logins.'
+  expired: 'Gamorite could no longer verify your account. Rejoin and use /login.'
+  stopped: 'Login service stopped. Please reconnect later.'
+  settings-changed: 'Login settings changed. Rejoin and use /login.'
+  too-many-groups: 'Too many mapped groups. Contact the server owner.'
+  status-offline: '&7You are signed out. Use &f/login &7to verify your account.'
+  status-account: '{accent}Gamorite &7· &f{username}'
+  status-perks: '{accent}Active perks &7· &f'
+  status-none: '&7None'
+  status-usage: '&7Use /gamorite status to see your own perks.'
+
+# The HTTPS form uses plain text. {player} in signing-in is the current Minecraft name.
+web:
+  title: 'Sign in to play'
+  start: 'Open a fresh link with /login in Minecraft.'
+  signing-in: 'Signing in as {player} on Minecraft. Check this is your name before continuing.'
+  token-label: 'Gamorite player token'
+  hint: 'Copy it from Connected apps on Gamorite.'
+  choice: 'Use my Gamorite name in chat and the player list'
+  mandatory: 'This server uses your Gamorite name in chat and the player list.'
+  submit: 'Get confirmation code'
+  preparing: 'Preparing your command…'
+  confirm: 'Run this in the same Minecraft session before the login timer ends. The server will then check your token.'
+  copy: 'Copy command'
+  copied: 'Copied'
+  copy-manually: 'Select the command and copy it manually.'
+  retry: 'This link is unavailable. Run /login in Minecraft for a fresh one.'

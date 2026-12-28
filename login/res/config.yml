@@ -1,0 +1,29 @@
+# Enable only on the login Hub of a Velocity network. Restart Paper after changing.
+network-hub: false
+
+# Required HTTPS origin with no path or trailing slash. Only the web page accepts tokens.
+login-origin: ''
+login-port: 18765
+
+# The app credentials belong in credentials.yml. Set the numeric community ID to pin the response.
+community-id: 0
+# Optional community slug for the /gamorite help link.
+community: ''
+
+login-timeout-seconds: 120
+max-failed-logins: 5
+
+# Each login checks the player's current Gamorite roles.
+# Create the groups in LuckPerms, then choose the mapping. Example:
+# role-groups:
+#   '123': vip
+#   supporter: supporter
+role-groups: {}
+
+# Optional group for every verified player, including players with no roles.
+linked-group: ''
+# Set true only if you want role names and community ranks to match group names automatically.
+auto-match-role-names: false
+
+# Recheck during play on the login server. 0 means only on login or a console refresh.
+recheck-roles-seconds: 300
